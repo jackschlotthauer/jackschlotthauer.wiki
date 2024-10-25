@@ -7,4 +7,4 @@ _(Ctrl+Click to open in a new tab)_
 * [CRUD Example](https://codepen.io/awncjpfn-the-solid/pen/bGXYOwx)
 * [Kennel Club Example](https://codepen.io/awncjpfn-the-solid/pen/BaXdwoK)
 * [LocalState Form Example](https://codepen.io/awncjpfn-the-solid/pen/MWNOyGE?editors=1000)
-* [Burron Component With State Hook](https://codepen.io/awncjpfn-the-solid/pen/zYgPrBr)
+* [Button Component With State Hook](https://codepen.io/awncjpfn-the-solid/pen/zYgPrBr)

@@ -1,1 +1,1 @@
-Examples in Codepen use React and TailwindCSS.
+All code is public domain. Feel free to form the examples as a starting point.

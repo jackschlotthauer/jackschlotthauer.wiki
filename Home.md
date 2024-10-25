@@ -1,6 +1,7 @@
 # Welcome to the jackschlotthauer wiki!
 
-### My Codepens
+### My Codepens 
+_(Ctrl+Click to open in a new tab)_
 
 * [React CRUD Example](https://codepen.io/awncjpfn-the-solid/pen/bGXYOwx)
 * [Kennel Club Example](https://codepen.io/awncjpfn-the-solid/pen/BaXdwoK)

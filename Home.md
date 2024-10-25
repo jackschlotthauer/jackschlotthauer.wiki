@@ -2,7 +2,7 @@
 [https://www.linkedin.com/in/jack-schlotthauer-a888691/](https://www.linkedin.com/in/jack-schlotthauer-a888691/)
 
 ### My Codepens 
-_(Ctrl+Click to open in a new tab)_
+_Fun React "toy" Examples_
 
 * [CRUD Reducer Example](https://codepen.io/awncjpfn-the-solid/pen/bGXYOwx)
 * [Kennel Club Example](https://codepen.io/awncjpfn-the-solid/pen/BaXdwoK)

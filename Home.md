@@ -1,5 +1,5 @@
 # Welcome to the jackschlotthauer wiki!
-[[LinkedIn](https://www.linkedin.com/in/jack-schlotthauer-a888691/)](https://www.linkedin.com/in/jack-schlotthauer-a888691/)
+[[https://www.linkedin.com/in/jack-schlotthauer-a888691/](https://www.linkedin.com/in/jack-schlotthauer-a888691/)
 
 ### My Codepens 
 _(Ctrl+Click to open in a new tab)_
